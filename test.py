@@ -1,1 +1,2 @@
 print("jus") 
+print("cafe") 
